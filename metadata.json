@@ -1,0 +1,6 @@
+{
+  "name": "Neon Wave",
+  "description": "Cyberpunk & Synthwave music player with spinning vinyl deck, real-time multi-mode audio visualizer, 10-band EQ, speed & pitch shifting, sleep timer, synced lyrics, and local audio support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

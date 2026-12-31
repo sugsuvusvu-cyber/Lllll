@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer Neon Cyan Halo -->
+    <path
+        android:pathData="M54,26 A28,28 0 1 1 53.99,26"
+        android:strokeWidth="3.5"
+        android:strokeColor="#00EAFF"
+        android:fillColor="#15051F" />
+
+    <!-- Vinyl Grooves -->
+    <path
+        android:pathData="M54,32 A22,22 0 1 1 53.99,32"
+        android:strokeWidth="1.2"
+        android:strokeColor="#4400EAFF"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M54,37 A17,17 0 1 1 53.99,37"
+        android:strokeWidth="1.2"
+        android:strokeColor="#33FF2BD6"
+        android:fillColor="#00000000" />
+
+    <!-- Vinyl Center Label Neon Magenta -->
+    <path
+        android:pathData="M54,42 A12,12 0 1 1 53.99,42"
+        android:fillColor="#FF2BD6" />
+
+    <!-- Neon Waveforms / Sine Wave across center -->
+    <path
+        android:pathData="M32,54 Q43,44 54,54 T76,54"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round" />
+
+    <!-- Center Spindle Pin -->
+    <path
+        android:pathData="M54,52 A2,2 0 1 1 53.99,52"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Neon Tonearm Stylus -->
+    <path
+        android:pathData="M78,32 L64,46 L60,45"
+        android:strokeWidth="2.5"
+        android:strokeColor="#00EAFF"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
